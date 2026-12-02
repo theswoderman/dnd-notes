@@ -478,7 +478,7 @@ Delving further into the caves, the party slew a tribe of jungle trolls led by a
 
 Minthur turned invisible and fled through the hole in the roof of the cave and vowed to kill as many innocents as he could to get back at the party for coming to his home unprovoked and looking for blood. He sped off to the southeast, seeking to destroy the city of Mushala. Diggory True Polymorphed into a dragon and a chase ensued. Loryn’s keen eyes were able to spot the trees being disturbed by Minthur’s wingbeats and the party was able to slay Minthur after Jakel was knocked unconscious. Without Loryn’s luck and sharp eyes, thousands of innocent lives would have been lost. 
 
-Returning to Minthur’s lair, the party collected over 500,000 gold worth of coins, gems, art, and other magic items, some of which were quite powerful. But, none of 
+Returning to Minthur’s lair, the party collected over 500,000 gold worth of coins, gems, art, and other magic items, some of which were quite powerful. But, none of  the items offered any major improvements over their current gear, however Diggory was able to harvest scales from Minthur and bring them to a talented enchanter Thalonir to commission a very powerful piece of armor and a shield.
 
   
   
@@ -730,3 +730,10 @@ Before heading to Dolghast, the party agreed it would be wise to tell loved ones
 Once in Blubberpike, Davynn had a bittersweet reunion with his parents before he asked if they would want his brother Nigel returned to life. They of course were skeptical but agreed. Diggory then cast True Resurrection and brought Nigel back to life. He immediately punched Davynn in the nuts before forgiving him and awkwardly but happily greeting his family. After a brief reunion, Davynn and his friends returned to Whitehall for one final good night’s rest before their long journey ahead.**
   
   
+
+
+The following morning, Davynn teleported the group to a few miles outside Cape Dirk, along the eastern coast of Dolghast. Davynn used the Seeming spell to disguise the party as soldiers with Jakel posing as a political prisoner. They were able to march through the gates unbothered, but they faced many questions and suspicious guards once they approached Tolvyrka Prison, where Yosco was being held. The guards said they would need to be escorted inside to meet with Captain Nastia Venrael for further questions.
+
+The Sons Of Thunder made it half way through the prison before entering a warded anti-magic room that immediately dispelled their disguise. The martial members of the group easily dealt with the guards before Captain Venrael appeared with specialized riot troops, along with a mysterious cultist of the Black Crown who called himself Tyranus. The party dealt with the captain and Tiberius, a very powerful cleric of the pain domain, before Tyranus transformed and revealed himself as Rask, a mighty demon and lieutenant of Aeralath. Rask was an extremely dangerous foe who managed to cut off Bathoz’s hand and nearly cut out Davynn’s tongue. They managed to slay Rask and free Yosco and the rest of his crewmates, which included an emerald dragonborn sorcerer named Zakarr, a human fighter named Charles, and a human ranger named Amara. Just then, further reinforcements arrived. This time, it was the Knights of the Phoenix, an elite band of 5 warriors who were in a way Dolghast’s own version of the Sons of Thunder. Badly wounded and not ready for another fight, the party fled via teleportation back to Whitehall.
+
+After regrowing Bathoz’s hand via the Regrowth spell, the Sons of Thunder teleported back to Dolghast, this time just outside the city of Brinemurk, a key chokepoint that the armies of the free world would need to take in order to continue their march into Dolghast. The plan was to occupy Brinemurk and use it as a forward base of operations as the armies pushed further north to Silnothas.
