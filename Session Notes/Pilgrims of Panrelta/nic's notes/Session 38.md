@@ -35,5 +35,5 @@ Beemo**
 **Thalrik  
 Gegga**
 
-turn off my concentration
-what's the yellow dot on falstad?
+
+guardian has 50 damage left
