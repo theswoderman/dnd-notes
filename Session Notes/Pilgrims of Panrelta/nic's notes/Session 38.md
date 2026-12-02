@@ -39,4 +39,8 @@ diggory gives thalrik a small pearl to crush which will let diggory know that th
 
 gegga & beemo had a conversation in the tavern with the dragonling Aurum that is currently living at temple trueheart, talking about where he grew up, near the ishtir marsh.
 
+we spend some time faffing about, chatting with members of the order of the golden gauntlet
+
+aroudn sunset we go up to the roof of temple trueheart with all the orders of the golden gauntlet, where they order of the golden gauntlet teach us about how circle magic works. he leads us in casting a purifying spell on antagony, despite's reprisal, the totem necklace, and the ring of dread command. everyone except for thol (who can't cast spells) join hands and close their eyes. diggory chants the words of the spells and we all channel our magic together
+
 i should ask diggory what he can tell me about my pact with torm
