@@ -36,4 +36,4 @@ Beemo**
 Gegga**
 
 turn off my concentration
-what's the yellow dot?
+what's the yellow dot on falstad?
