@@ -40,6 +40,8 @@ He was raised by Ceris, a wood elf ranger. Ceris was a form of the silver dragon
 
 At [[Temple Trueheart]], [[Zarisk]] told him that in some way he has the heart of a dragon, which is why [[Twitchtail]] took a draconic form and why he has always been so different from other goblins. See [[Arrival at Temple Trueheart]].
 
+[[Zarisk]] could not explain what that means. He has lived in [[The Iron Oak Woods]] for centuries studying what makes heroes special, found nothing until Gribnik, whose break from his goblin clan intrigued him, and saw in him a true hero, inborn. That is why he has kept watching him and guiding his journey. See [[The Purification Ritual at Temple Trueheart]].
+
 ## Sources
 - [[Session 27]]
 - [[Session 28]]
@@ -48,3 +50,4 @@ At [[Temple Trueheart]], [[Zarisk]] told him that in some way he has the heart o
 - [[Session 31]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]

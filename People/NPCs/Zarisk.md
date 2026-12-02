@@ -29,8 +29,14 @@ Zarisk sits on a council in [[Bahamut]]'s inner circle. The balance of powers am
 
 He told [[Gribnik Mossfoot]] that [[Twitchtail]] took a draconic form because in some way [[Gribnik Mossfoot|Gribnik]] has the heart of a dragon, which is why he has always been so different from other goblins. See [[Arrival at Temple Trueheart]].
 
+## Gribnik
+Zarisk has lived in [[The Iron Oak Woods]] for centuries, studying what makes heroes special. He could not identify anything until he found [[Gribnik Mossfoot|Gribnik]], whose break from the life of his goblin clan intrigued him. He saw a true hero in [[Gribnik Mossfoot|Gribnik]], inborn, and that is why he has kept watching him and guiding his journey. What having the heart of a dragon means, he says, is not really possible to explain.
+
+Before [[The Good Ones]] left [[Temple Trueheart]] he offered them a choice of a few different buffs, scales from his chest. See [[The Purification Ritual at Temple Trueheart]].
+
 The spellings of all three names are unconfirmed.
 
 ## Sources
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]

@@ -7,7 +7,7 @@ aliases: [Torin]
 **Race:** Gnome
 **Role:** High priest of [[Illmater]]; leader of [[The Bettermans Guild]]
 **Mount:** [[Lightfoot]], a pegasus, presumed dead
-**Status:** Alive, at [[Temple Trueheart]]
+**Status:** Alive, back at [[The Bettermans Guild]]'s camp
 
 ## Summary
 Leads [[The Bettermans Guild]] from [[The Iron Oak Woods]], sheltering refugees and supporting those trying to do good. Under his leadership the camp has grown from roughly 100 people to 300, with about 250 of them in the guild proper.
@@ -59,7 +59,10 @@ He was bound to the altar by magic and could not be moved by strength or by spel
 
 [[Lightfoot]] is presumed dead, probably killed by [[Oraecheon Blackspire|Blackspire]] when he captured Torin.
 
-On the night of the following full moon the silver dragon [[Zarisk]] destroyed most of the abbey above the tunnels, and carried [[The Good Ones]] to [[Temple Trueheart]]. Torin went with them, and the clerics of the temple revived him. He has been seen only briefly since. See [[The Destruction of the Abbey]] and [[Arrival at Temple Trueheart]].
+On the night of the following full moon the silver dragon [[Zarisk]] destroyed most of the abbey above the tunnels, and carried [[The Good Ones]] to [[Temple Trueheart]]. Torin went with them, and the clerics of the temple revived him. See [[The Destruction of the Abbey]] and [[Arrival at Temple Trueheart]].
+
+## The shadow lifts
+By the time [[The Good Ones]] returned to the camp from [[Temple Trueheart]], Torin was back there. He told them the shadow that had been weighing on him and disturbing his connection with [[Illmater]] has left, and that he feels the balance of power has tipped back in the right direction. See [[Return from Temple Trueheart]].
 
 See [[Panrelta Loose Ends]] for open questions.
 
@@ -69,3 +72,4 @@ See [[Panrelta Loose Ends]] for open questions.
 - [[Session 34]]
 - [[Session 35]]
 - [[Session 36]]
+- [[Session 38]]

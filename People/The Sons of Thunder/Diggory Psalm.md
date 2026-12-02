@@ -29,7 +29,7 @@ he came to [[Thalrik Lastfeast]] in a dream and provided him with a new weapon w
 - Honored his bargain with the devil [[Skrezzit]] on a technicality: by summoning it thousands of feet in the air
 - Used Temple of the Gods to create a fortress in [[The Beastlands]] where the party made their stand against [[Cerrunos|the Erdking]]
 - True Polymorphed into a dragon to chase [[Minthur]] when the hybrid dragon fled for the city of Mushala
-- Harvested [[Minthur]]'s scales to commission a very powerful suit of armor and a shield from a talented enchanter. See [[The Slaying of Minthur]]
+- Harvested [[Minthur]]'s scales to commission a very powerful suit of armor and a shield from a talented enchanter in [[Thalonir]]. See [[The Slaying of Minthur]]
 - Surrendered his soul, until then [[Torm]]'s, to reach the top of the [[Tower of Fate]], and so handed it to the lich [[Vhal Nimzur]]. Many of his divine powers became powers of undeath. See [[The Ascent of the Tower of Fate]]
 - Kept the whole party alive through [[Vhal Nimzur]]'s 10th-level spell
 - Brought [[Davynn Brindleknot|Davynn]]'s brother [[Nigel]] back with True Resurrection. See [[Nigel's Resurrection]]
@@ -52,9 +52,11 @@ He told [[Thalrik Lastfeast|Thalrik]] in confidence that [[The Order of the Gold
 
 When [[Falstad Firebeard]] argued that the order should take a more offensive posture, he named threats they had taken out before anyone knew of them, and admitted he had been unable to detect [[Bane]]'s presence growing: [[Bane]] chose his champion tactically, so that Diggory would not be aware of him and would not seek him out. He is forming his own council, [[The League of Celestial Champions]], to coordinate against evil with orders gathered around other gods, such as [[Moradin]] and [[Illmater]].
 
-He purged the curses from the party's cursed items and transferred their magic into the [[Ring of Divine Inspiration]], and told them of [[Antagony]], [[Oraecheon Blackspire]]'s sword. He recommended that [[Gegga]] bring her mask to [[Davynn Brindleknot|Davynn]] at the end of [[The Pilgrimage]], and said [[The Sons of Thunder]] will wait for the party near what used to be the [[Blackwaste]] to see them through to the end.
+He offered to purge the curses from the party's cursed items and transfer their magic into a new item, and told them of [[Antagony]], [[Oraecheon Blackspire]]'s sword. He recommended that [[Gegga]] bring her mask to [[Davynn Brindleknot|Davynn]] at the end of [[The Pilgrimage]], and said [[The Sons of Thunder]] will wait for the party near what used to be the [[Blackwaste]] to see them through to the end.
 
-In the sparring match the next day he joined the fight after [[Gilead Dragonsong|Gilead]] fell. [[Thol]] took the [[Hand of Truth]] from him, on a second attempt bought with the [[Golden Hourglass]]. He remains a very capable caster, and went a bit easy on the party. See [[The Sparring Match at Temple Trueheart]].
+In the sparring match the next day he joined the fight after [[Gilead Dragonsong|Gilead]] fell. [[Thol]] took the [[Hand of Truth]] from him, on a second attempt bought with the [[Golden Hourglass]]. He remains a very capable caster, and went a bit easy on the party. The party eventually "defeated" him, but he was clearly capable of fighting much longer, and held his own despite being outnumbered. See [[The Sparring Match at Temple Trueheart]].
+
+That evening he led the party in a circle magic ritual on the temple roof, with the party channeling their magic through him, that purged [[Despot's Reprisal]], [[Tyrant's Totem Necklace]] and [[Ring of Dread Command]], destroyed [[Antagony]], and produced the [[Ring of Divine Inspiration]]. He gave [[Thalrik Lastfeast|Thalrik]] a small pearl that, crushed, lets him know [[The Good Ones]] wish to speak with him. The rest of the order is to slay [[Oraecheon Blackspire]] for good. He then teleported the party back to [[The Bettermans Guild]]'s camp. See [[The Purification Ritual at Temple Trueheart]].
 
 ## Sources
 - [[Prelude for Thalrik Lastfeast]]
@@ -63,4 +65,5 @@ In the sparring match the next day he joined the fight after [[Gilead Dragonsong
 - [[Session 35]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]
 - [[Campaign 1 Summary]]

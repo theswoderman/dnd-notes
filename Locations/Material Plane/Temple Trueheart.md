@@ -14,7 +14,7 @@ A holy site of [[Torm]], also recorded as Castle Trueheart, the temple [[Diggory
 
 [[The Good Ones]] were carried here by the silver dragon [[Zarisk]] after [[The Destruction of the Abbey]]. [[Falstad Firebeard]]'s cursed arm was cut off here, followed by a healing ritual lasting many hours, and the temple's clerics revived [[Torin Turen]], who had come with the party. See [[Arrival at Temple Trueheart]].
 
-The order challenged [[The Good Ones]] to a sparring match here the next day. See [[The Sparring Match at Temple Trueheart]].
+The order challenged [[The Good Ones]] to a sparring match here the next day. See [[The Sparring Match at Temple Trueheart]]. That evening, on the temple roof, [[Diggory Psalm]] led the party in a circle magic ritual that purged their cursed items, and then teleported them back to [[The Bettermans Guild]]'s camp. See [[The Purification Ritual at Temple Trueheart]].
 
 ## Members
 The temple's members belong to [[The Order of the Golden Gauntlet]].
@@ -34,3 +34,4 @@ See [[Panrelta Loose Ends]] for open questions.
 - [[Thalrik's Dream]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]

@@ -16,10 +16,11 @@ The camp has grown from roughly 100 people to 300, gathered around a guild of ab
 [[Torin Turen]]'s speech there set out the purpose of the guild: to create better men, and to offer a life full of strife. He toasted the better men who have died for that cause and those who still will.
 
 ## Under pressure
-- [[Mossclaw]] incursions. The camp has been fending off raids the whole time [[The Good Ones]] were in the mines. One with a black mohawk was chased off and is expected back with reinforcements
-- [[Torin Turen]] is failing. He has barely slept, his connection to [[Illmater]] is degrading, and he has now ridden alone into the [[Sage Thorn Forest|Sagethorn]] (see [[Torin's Flight into the Sagethorn]])
+- [[Mossclaw]] incursions. The camp fended off raids the whole time [[The Good Ones]] were in the mines. One with a black mohawk was chased off and was expected back with reinforcements. By the party's return from [[Temple Trueheart]] the Mossclaw seemed to have retreated rapidly
+- [[Torin Turen]] was failing. He barely slept, his connection to [[Illmater]] was degrading, and he rode alone into the [[Sage Thorn Forest|Sagethorn]] (see [[Torin's Flight into the Sagethorn]]). He is back at the camp, and says the shadow weighing on him has left. See [[Return from Temple Trueheart]]
 - [[Ky'ar Lastet]] is stepping up, and wants full leadership
 - One of the guild's stonemasons did not come back from the deep mines
 
 ## Sources
 - [[Session 28]]
+- [[Session 38]]

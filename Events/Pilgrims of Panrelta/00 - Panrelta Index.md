@@ -47,7 +47,9 @@ Six travelers bound by [[The Pilgrimage]]'s tenets, chief among them an obligati
 17. [[The Death of Oraecheon Blackspire]]
 18. [[The Destruction of the Abbey]]
 19. [[Arrival at Temple Trueheart]]
-20. [[The Sparring Match at Temple Trueheart]], *most recent*
+20. [[The Sparring Match at Temple Trueheart]]
+21. [[The Purification Ritual at Temple Trueheart]]
+22. [[Return from Temple Trueheart]], *most recent*
 
 Running alongside most of the above: [[The Dusk Hag's Dreams]].
 

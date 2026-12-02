@@ -10,17 +10,17 @@ Unresolved threads from the [[00 - Panrelta Index|Pilgrims of Panrelta]] campaig
 
 - [[The Black Grail]] is a ritual, and it consumed part of [[Torin Turen|Torin]]'s soul to make [[Oraecheon Blackspire|Blackspire]] a death knight before [[The Good Ones]] interrupted it. Whether the lost part of his soul can be restored is unknown
 - [[The Abyssal Orb]] spoke for the first time. It told [[Thalrik Lastfeast]] "free me"
-- [[Torin Turen]] was revived by the clerics at [[Temple Trueheart]] and has been seen only briefly since. What state he is in with part of his soul consumed is unknown. The party thinks a hag lured him into the forest, and what he wanted with the soldier of [[Bane]] he dug up is also unknown
+- [[Torin Turen]] was revived by the clerics at [[Temple Trueheart]] and is back at [[The Bettermans Guild]]'s camp. He says the shadow weighing on him has left and the balance of power has tipped back in the right direction. What state he is in with part of his soul consumed, and what tipped the balance, are unknown. The party thinks a hag lured him into the forest, and what he wanted with the soldier of [[Bane]] he dug up is also unknown
 - The true nature of the [[Right of Return]] is unknown, and the magical source of the blessing has not been divined. [[Diggory Psalm]] asked the party about it at [[Temple Trueheart]], and none of them could say
 - [[Falstad Firebeard|Falstad]] carries the curse of the Dead Three, laid on him by [[Oraecheon Blackspire|Blackspire]]. [[Thalrik Lastfeast|Thalrik]] lost his divine connection at the moment it set in, though he can still cast. Whether [[Thalrik Lastfeast|Thalrik]]'s loss is the same curse, and whether cutting off [[Falstad Firebeard|Falstad]]'s arm ended it, are unknown
 - [[Berrenar]] suggested [[Falstad Firebeard|Falstad]] draw his power from another god and named [[Illmater]]. The choice is his and has not been made
-- The sparring match against [[Aeroth]], [[Gilead Dragonsong]] and [[Diggory Psalm]] at [[Temple Trueheart]] is still underway. [[Thalrik Lastfeast|Thalrik]] has used the [[Golden Hourglass]] once in it, and must return it before the party leaves. See [[The Sparring Match at Temple Trueheart]]
+- Whether [[The Order of the Golden Gauntlet]] has slain [[Oraecheon Blackspire]] for good. The rest of the order set out to do it after the party left [[Temple Trueheart]]
 - What the greatwyrm in [[Gegga]]'s flashback to her [[The Garden of Dreams|Garden of Dreams]] dream is, and what curse was on her mask. [[Diggory Psalm]] recommended bringing the mask to [[Davynn Brindleknot]] at the end of [[The Pilgrimage]]
-- What [[Zarisk]] means by [[Gribnik Mossfoot]] having, in some way, the heart of a dragon
+- What [[Zarisk]] means by [[Gribnik Mossfoot]] having, in some way, the heart of a dragon. [[Zarisk]] says it is not really possible to explain
 - What [[Tiamat]] is moving toward, and whether [[The Good Ones]] will be among the fifty heroes [[Zarisk]] is gathering to hold her back
-- Where [[Antagony]], [[Oraecheon Blackspire]]'s sword, is now
 - [[Ky'ar Lastet]] has the camp and wants the guild. [[Torin Turen|Torin]] endorsed him, but the ambition predates the endorsement. Whether he can hold it against the [[Mossclaw]] without [[Torin Turen|Torin]] is unclear
 - The [[Mossclaw]] raids on [[The Bettermans Guild]]'s camp, and the one with the black mohawk who is expected back with reinforcements. The [[Mossclaw]] are [[Gribnik Mossfoot]]'s former tribe, and the raider [[Ky'ar Lastet]] saw matches a goblin the party once spared. Whether they know [[Gribnik Mossfoot|Gribnik]] is with [[The Good Ones]] is unknown. Whether the raids are connected to the [[House Dufrey]]--[[House Keroskav]] dispute over [[Yorrisk]] is also unclear
+- The [[Mossclaw]] seem to have retreated rapidly before the party's return from [[Temple Trueheart]]. Why is unknown
 - One of the guild's stonemasons never came back from the deep mines. What the guild expects of the party for it is unclear. [[Aisha]]'s role in [[The Bettermans Guild]] is also unrecorded
 
 ## The hags
@@ -28,7 +28,7 @@ Unresolved threads from the [[00 - Panrelta Index|Pilgrims of Panrelta]] campaig
 - [[Mirna Gribwood]], a dusk hag and [[Beemo]]'s aunt, is in the party's dreams, and the whole coven is circle casting it together. Spelling of her name unconfirmed. See [[The Dusk Hag's Dreams]]
 - She appears to everyone except [[Beemo]], who is the one they want dead. No explanation
 - "I like this mind of yours, I'll stay a while." Whether she is now lodged in someone, and whose
-- [[Torin Turen]] called [[Beemo]] "little shadow", a name only hags have used for him, and then said under zone of truth that he does not know why he knows it and has never spoken to a hag. The other presence he feels where [[Illmater]] should be is the obvious candidate
+- [[Torin Turen]] called [[Beemo]] "little shadow", a name only hags have used for him, and then said under zone of truth that he does not know why he knows it and has never spoken to a hag. The other presence he felt where [[Illmater]] should be is the obvious candidate. He says it has since left him
 - After weeks of the coven's dreams, the party had good dreams for once, and [[Beemo]] woke feeling lighter. Whether the coven's hold has slipped, or something else changed, is unclear
 - The [[Sisters of the Gnarled Veil]] are trying to kill [[Beemo]], and may also be working to resurrect a dragon. Both he and the shade they sent after him are their creations, one "successful" and one not, and it is unclear which is which. Why the coven wants him dead, and what they were trying to create, are unknown. See [[The Shade Sent for Beemo]]
 - Whatever the [[Sisters of the Gnarled Veil]] are planning is happening in the [[Dragonspine Mountains]], the same range where [[Diggory Psalm]] built his temple to [[Torm]]. It went unseen by both [[Diggory Psalm|Diggory]] and [[Torm]] until [[Jäkel Aleister le Rouge|Jäkel]] warned them

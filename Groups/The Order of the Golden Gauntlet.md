@@ -22,6 +22,8 @@ The order has members powerful enough to defeat [[Oraecheon Blackspire]] fully, 
 
 The order challenged [[The Good Ones]] to a friendly sparring match. See [[The Sparring Match at Temple Trueheart]].
 
+That evening the order taught the party how circle magic works, and [[Diggory Psalm]] led them in a ritual on the temple roof that purged the party's cursed items. Once the party was sent back to [[The Bettermans Guild]]'s camp, the rest of the order was to go and slay [[Oraecheon Blackspire]] for good. See [[The Purification Ritual at Temple Trueheart]].
+
 ## Known members
 - [[Diggory Psalm]], who runs it
 - [[Aeroth]]
@@ -37,3 +39,4 @@ The order challenged [[The Good Ones]] to a friendly sparring match. See [[The S
 - [[Thalrik's Dream]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]

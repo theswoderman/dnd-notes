@@ -14,7 +14,11 @@ The woods are the seat of Iron Oak [[House Dufrey]], whose heraldry is green fie
 
 That puts [[The Bettermans Guild]]'s camp, and therefore the party's home base, inside contested ground.
 
+## Zarisk
+The silver dragon [[Zarisk]] has lived in the woods for centuries, studying what makes heroes special. See [[The Purification Ritual at Temple Trueheart]].
+
 See [[The Dusk Hag's Dreams]] and [[Panrelta Loose Ends]] for open questions.
 
 ## Sources
 - [[Session 28]]
+- [[Session 38]]

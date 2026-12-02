@@ -66,7 +66,9 @@ The silver dragon [[Zarisk]] carried him to [[Temple Trueheart]] with the rest o
 
 [[Diggory Psalm|Diggory]] told him in confidence that [[The Order of the Golden Gauntlet]] could use his assistance once [[The Pilgrimage]] is over. The order recently lost a member, [[Vladislav]], and is interested in Thalrik joining, since [[Torm]] chose him as a new champion by granting him the [[Hand of Valor]]. He also lent him a [[Golden Hourglass|golden hourglass]] that turns time back when flipped, to use or not in the sparring match against [[Aeroth]], [[Gilead Dragonsong]] and [[Diggory Psalm|Diggory]]. He must return it before the party leaves the temple, and is not to mention it to the others. See [[Arrival at Temple Trueheart]].
 
-In the match he used the hourglass to give [[Thol]] a second attempt at taking the [[Hand of Truth]] from [[Diggory Psalm|Diggory]], which succeeded. See [[The Sparring Match at Temple Trueheart]].
+In the match he used the hourglass to give [[Thol]] a second attempt at taking the [[Hand of Truth]] from [[Diggory Psalm|Diggory]], which succeeded. Afterward he told [[Diggory Psalm|Diggory]] when he had used it, and chose to keep it a secret from [[Thol]], for whom [[Diggory Psalm|Diggory]] said the success likely meant a lot. He returned the hourglass before the party left the temple. See [[The Sparring Match at Temple Trueheart]].
+
+[[Diggory Psalm|Diggory]] gave him a small pearl: crushing it lets [[Diggory Psalm|Diggory]] know that [[The Good Ones]] wish to speak with him. He took part in the circle magic ritual that purged the party's cursed items, during which the forms of [[Torm]], [[Berrenar]] and [[Illmater]] watched from the constellations. See [[The Purification Ritual at Temple Trueheart]].
 
 ## Sources
 - [[Prelude for Thalrik Lastfeast]]
@@ -80,3 +82,4 @@ In the match he used the hourglass to give [[Thol]] a second attempt at taking t
 - [[Session 35]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]

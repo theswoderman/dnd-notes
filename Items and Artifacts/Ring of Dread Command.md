@@ -10,7 +10,7 @@ A ring worn by the Fist of Oppression, the purple-armored knight of [[The Fists 
 
 Its curse made [[Thol]] unwilling to follow authorities.
 
-[[Diggory Psalm]] purged its curse at [[Temple Trueheart]] along with the party's other cursed items, and transferred their magic into the [[Ring of Divine Inspiration]]. See [[Arrival at Temple Trueheart]].
+[[Diggory Psalm]] purged its curse at [[Temple Trueheart]] along with the party's other cursed items, in a circle magic ritual the party joined, and their magic went into the [[Ring of Divine Inspiration]]. See [[The Purification Ritual at Temple Trueheart]].
 
 It was first recorded as the Fist of Tyranny's ring and then the Fist of Oppression's ring, before it was identified. Both old names are kept as aliases.
 
@@ -18,3 +18,4 @@ It was first recorded as the Fist of Tyranny's ring and then the Fist of Oppress
 - [[Session 31]]
 - [[Session 32]]
 - [[Session 37]]
+- [[Session 38]]

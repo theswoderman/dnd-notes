@@ -11,7 +11,10 @@ Part of [[The Bettermans Guild]]. She reported the [[Mossclaw]] raids on the cam
 
 See [[Return to the Bettermans Guild]].
 
+When [[The Good Ones]] came back from [[Temple Trueheart]], she told them the [[Mossclaw]] seem to have retreated rapidly. See [[Return from Temple Trueheart]].
+
 See [[Panrelta Loose Ends]] for open questions.
 
 ## Sources
 - [[Session 28]]
+- [[Session 38]]

@@ -6,7 +6,7 @@ aliases: [Orithian Blackspire]
 
 **Race:** Drow, later a death knight
 **Affiliation:** [[Bane]], as his champion
-**Status:** Killed by [[The Good Ones]] beneath [[The Abbey]]. As a death knight he will reform within days, and [[The Order of the Golden Gauntlet]] is to defeat him for good
+**Status:** Killed by [[The Good Ones]] beneath [[The Abbey]]. As a death knight he will reform within days, and [[The Order of the Golden Gauntlet]] set out to slay him for good
 
 ## Summary
 A [[The Drow|drow]] prince, the youngest son of one of the great houses (recorded as Baenra), and the champion of [[Bane]]. Many centuries ago, perhaps a millennium, he led a small splinter of [[The Drow|drow]] out of the Underdark city recorded as Menzoveldrin in rebellion against [[Lolth]]. They were no allies of the surface lands, and meant to build a new empire free of [[Lolth]]'s oppression of their sex. His followers, other princes and lesser noblemen of the Underdark, were the Blackspire Brotherhood. In less than a century they mutinied against his hateful and selfish leadership, and apparently sealed him to die alone in a crypt he had built to resemble his home. That crypt is the tunnels beneath [[The Abbey]].
@@ -23,6 +23,8 @@ His sword is [[Antagony]].
 
 [[Bane]] himself was not at the abbey, only his champion. [[Bane]] chose him tactically, so that [[Diggory Psalm]] would not be aware of him and would not seek him out. Death knights reform within one to four days of their death, and [[The Order of the Golden Gauntlet]] has members powerful enough to defeat him fully when he does. [[The Good Ones]] will not be involved. See [[Arrival at Temple Trueheart]].
 
+The rest of the order was to go after him once [[Diggory Psalm]] had sent [[The Good Ones]] back to [[The Bettermans Guild]]'s camp. [[Antagony]] was purged and destroyed in the ritual at [[Temple Trueheart]]. See [[The Purification Ritual at Temple Trueheart]].
+
 See [[Panrelta Loose Ends]] for open questions.
 
 ## Sources
@@ -33,3 +35,4 @@ See [[Panrelta Loose Ends]] for open questions.
 - [[Session 35]]
 - [[Session 36]]
 - [[Session 37]]
+- [[Session 38]]
