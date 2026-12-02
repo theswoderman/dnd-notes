@@ -39,3 +39,4 @@ diggory gives thalrik a small pearl to crush which will let diggory know that th
 
 gegga & beemo had a conversation in the tavern with the dragonling Aurum that is currently living at temple trueheart, talking about where he grew up, near the ishtir marsh.
 
+i should ask diggory what he can tell me about my pact with torm
