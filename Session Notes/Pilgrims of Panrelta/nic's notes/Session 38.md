@@ -33,6 +33,9 @@ gribnik and zarisk have a conversation about what it means for him to have the h
 
 i told diggory when i used the hourglass, allowing thol to disarm him in the bout. diggory expressed that this success likely meant a lot to thol, and thalrik chose to keep the moment a secret from thol.
 
-diggory and the other members of the order of the golden gauntlet will go and slay blackspire for good after they send us back to the refugee camp
+diggory tells us that the other members of the order of the golden gauntlet will go and slay blackspire for good after they send us back to the refugee camp
 
 diggory gives thalrik a small pearl to crush which will let diggory know that the good ones wish to speak with him
+
+gegga & beemo had a conversation in the tavern with the dragonling Aurum that is currently living at temple trueheart, talking about where he grew up, near the ishtir marsh.
+
