@@ -42,7 +42,7 @@ gegga & beemo had a conversation in the tavern with the dragonling Aurum that is
 we spend some time faffing about, chatting with members of the order of the golden gauntlet
 
 aroudn sunset we go up to the roof of temple trueheart with all the orders of the golden gauntlet, where they order of the golden gauntlet teach us about how circle magic works. he leads us in casting a purifying spell on antagony, despite's reprisal, the totem necklace, and the ring of dread command. everyone except for thol (who can't cast spells) join hands and close their eyes. diggory chants the words of the spells and we all channel our magic together. our attention is completely consumed by the ritual as we all act as an extension of diggory's magic. thol sees us all begin to slowly float off the ground.
-we successfully purge antagony, but take some damage in the process
+we successfully purge the items, but take significant damage in the process
 
 
 i should ask diggory what he can tell me about my pact with torm
