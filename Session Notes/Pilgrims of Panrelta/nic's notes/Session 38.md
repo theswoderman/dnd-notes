@@ -44,9 +44,11 @@ we spend some time faffing about, chatting with members of the order of the gold
 around sunset we go up to the roof of temple trueheart with all the orders of the golden gauntlet, where they order of the golden gauntlet teach us about how circle magic works. he leads us in casting a purifying spell on antagony, despite's reprisal, the totem necklace, and the ring of dread command. everyone except for thol (who can't cast spells) join hands and close their eyes. diggory chants the words of the spells and we all channel our magic together. our attention is completely consumed by the ritual as we all act as an extension of diggory's magic. thol sees us all begin to slowly float off the ground.
 we successfully purge the items, but take significant damage in the process
 we received the ring of divine inspiration
-we see the form of torm, berrenar, and ilmater watching over our ritual from the constellations in the stars
+we see the form of torm, berrenar, and Illmater watching over our ritual from the constellations in the stars
 
 zarisk gives us an option of a few different buffs, scales off of his chest
 diggory teleports us back to the refugee camp, we arrive in the middle of the pond, getting wet but not hurt
 
 aisha tells us that the mossclaw clan seems to have rapidly retreated recently, we're not sure why
+
+torin tells us that the shadow weighing on him and disturbing his connection with Illmater has left. he feels that the balance of power has tipped back into the right direction
