@@ -27,13 +27,3 @@
 
 ## Notes
 
-**Gribnik  
-Falstad**  
-**DIGGORY  
-Beemo**  
-**Thol**  
-**Thalrik  
-Gegga**
-
-
-guardian has 40 damage left
