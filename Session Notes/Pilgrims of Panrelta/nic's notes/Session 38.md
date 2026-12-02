@@ -1,0 +1,29 @@
+# Session 38
+
+## Where we left off
+
+- Mid-fight in the friendly duel against [[The Order of the Golden Gauntlet]] at [[Temple Trueheart]]; see [[The Sparring Match at Temple Trueheart]]
+- [[Gilead Dragonsong|Gilead]] and [[Aeroth]] are down; only [[Diggory Psalm|Diggory]] is left
+- [[Thol]] took [[Diggory Psalm|Diggory]]'s sword (second try, via the [[Golden Hourglass]]); he's still a strong caster
+- Initiative: [[Gribnik Mossfoot|Gribnik]], [[Falstad Firebeard|Falstad]], [[Diggory Psalm|Diggory]], **[[Beemo]] (up next)**, [[Thol]], [[Thalrik Lastfeast|Thalrik]], [[Gegga]]
+- [[Thalrik Lastfeast|Thalrik]] has used the [[Golden Hourglass]] once; return it before leaving, tell no one
+- After the match: [[Falstad Firebeard|Falstad]] still picking a new god; bring [[Gegga]]'s mask to [[Davynn Brindleknot]] at the end of [[The Pilgrimage]]; [[The Sons of Thunder]] meet the party near the old [[Blackwaste]]
+
+## Open threads
+
+- Can the part of [[Torin Turen|Torin]]'s soul consumed by [[The Black Grail]] be restored?
+- How does [[Torin Turen|Torin]] know the name "little shadow"?
+- What does [[Zarisk]] mean by [[Gribnik Mossfoot|Gribnik]] having the heart of a dragon?
+- What is the greatwyrm in [[Gegga]]'s vision, and what curse was on her mask?
+- Why do the [[Sisters of the Gnarled Veil]] want [[Beemo]] dead, and what are they planning in the [[Dragonspine Mountains]]?
+- Why does [[Mirna Gribwood]] appear to everyone except [[Beemo]], and is she lodged in someone's mind?
+- Did losing the arm end [[Falstad Firebeard|Falstad]]'s curse, and is [[Thalrik Lastfeast|Thalrik]]'s lost connection the same curse?
+- What is the true nature of the [[Right of Return]]?
+- What does [[The Abyssal Orb]] want freeing from?
+- What is [[Tiamat]] moving toward?
+- Where is [[Antagony]] now?
+- What does [[Thalrik Lastfeast|Thalrik]]'s soul-pact with [[Torm]] mean in practice?
+- Where is [[Yorrisk]]?
+
+## Notes
+
