@@ -27,3 +27,13 @@
 
 ## Notes
 
+**Gribnik  
+Falstad**  
+**DIGGORY  
+Beemo**  
+**Thol**  
+**Thalrik  
+Gegga**
+
+turn off my concentration
+what's the yellow dot?
