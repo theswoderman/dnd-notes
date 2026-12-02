@@ -27,6 +27,7 @@ aliases:
 - Struck the killing blow on [[Cerrunos|the Erdking]], god of hunting, with True Telekinesis in [[The Beastlands]]
 - Nearly killed by [[Chronus]]'s 9th-level Time Ravage in [[Mechanus]], aging him to within thirty days of death
 - Involved in the death of his brother [[Nigel]] before the campaign, a guilt [[Kovir]] judged him for. He did not speak to his parents again until he returned to [[Blubberpike]] with [[Diggory Psalm|Diggory]], who brought [[Nigel]] back with True Resurrection. See [[Nigel's Resurrection]]
+- Disguised the party as Dolghast soldiers with Seeming to get them into Tolvyrka Prison, and was nearly left without a tongue by the demon [[Rask]]. See [[The Raid on Tolvyrka Prison]]
 
 ## Ten years later
 He is a gnome evocation wizard, among the most preeminent of his time, and may have no true rival on the material plane.

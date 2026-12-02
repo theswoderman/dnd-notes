@@ -9,7 +9,7 @@ Returned from [[Limbo]], [[The Sons of Thunder]] regrouped at a war council in [
 
 The combined armies of the allies would amass at [[Stonehold]] and march north into [[Dolghast]].
 
-While the armies gathered, [[The Sons of Thunder]] would infiltrate the coastal city of Cape Durk, where [[Yosco]] and the rest of Ghara J'boi's friends and crew were being held captive. With luck [[Yosco]] could tell them something of [[Dolghast]]'s plans, which the party could use to aid the marching armies.
+While the armies gathered, [[The Sons of Thunder]] would infiltrate the coastal city of [[Cape Durk]], where [[Yosco]] and the rest of Ghara J'boi's friends and crew were being held captive. With luck [[Yosco]] could tell them something of [[Dolghast]]'s plans, which the party could use to aid the marching armies.
 
 From there the party would head further north and enter the [[Nine Hells of Baator|Nine Hells]] through the planar gate within Hellfrost Crater. In Hell they meant to do two things at once: attune [[Queensbane]], and free [[Jäkel Aleister le Rouge|Jakel]]'s soul from [[Zargon the Immortal|Zargon]]. That meant reaching [[Zargon the Immortal|Zargon]]'s throne on the lowest level of Hell, now held by [[Asmodeus]], speaking with [[Asmodeus]], and finding some way to destroy the [[Horn of Zargon|horn]] and kill [[Zargon the Immortal|Zargon]] for good. They hoped the [[Rose of Asmodeus]] would buy them an audience.
 

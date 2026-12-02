@@ -34,6 +34,7 @@ Exiled from his leonin tribe in the [[Golden Plains]] after losing a duel to [[K
 - Absorbed [[Chronus]]'s power into [[Queensbane]], attuning it to [[Mechanus]] (the third of six attunements)
 - Forced to his knees by the presence of [[Sorith Menyar-Ag]], God-King of the Gith'zerai, he stood and talked back, and won the God-King's aid. See [[Into Limbo]]
 - Killed [[Krintak Cinderheart]] a second time in [[Warrior's Rest]]. See [[The Battle of Warrior's Rest]]
+- Lost a hand to the demon [[Rask]] at Tolvyrka Prison; it was regrown with the Regrowth spell. See [[The Raid on Tolvyrka Prison]]
 
 ## Ten years later
 A leonin totem barbarian and Dreadclaw, he is the moral heart of [[The Sons of Thunder]] and the one who wielded [[Queensbane]] against [[Aeralath]].

@@ -11,4 +11,7 @@ Deeper in the caves, they killed a tribe of jungle trolls led by a troll shaman 
 
 [[Minthur]] turned invisible and flew for the city of Mushala, vowing to kill as many innocents as he could. [[Diggory Psalm|Diggory]] True Polymorphed into a dragon and the party gave chase. [[Loryn Malcovitch|Loryn]]'s keen eyes spotted the trees being disturbed by [[Minthur]]'s invisible wingbeats, and they ran him down. [[Jäkel Aleister le Rouge|Jakel]] was knocked unconscious but they killed [[Minthur]] before he could reach Mushala.
 
-The party recovered over 500,000 gold worth of coins, gems, art, and magic items from the lair.
+The party recovered over 500,000 gold worth of coins, gems, art, and magic items from the lair, some of them quite powerful, though none offered a major improvement over their current gear. [[Diggory Psalm|Diggory]] harvested [[Minthur]]'s scales and brought them to a talented enchanter, probably in [[Thalonir]], to commission a very powerful suit of armor and a shield.
+
+## Sources
+- [[Campaign 1 Summary]]

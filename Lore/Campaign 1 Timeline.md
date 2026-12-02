@@ -68,6 +68,7 @@ The whole of Campaign 1 spans roughly one year of in-game time. [[Aeralath]]'s d
 49. [[The Ascent of the Tower of Fate]]
 50. [[The War Council at Gildurn]]
 51. [[Nigel's Resurrection]]
+52. [[The Raid on Tolvyrka Prison]]
 
 See [[Campaign 1 Loose Ends]].
 

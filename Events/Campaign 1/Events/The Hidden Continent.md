@@ -3,7 +3,7 @@ tags: [event, major]
 ---
 # The Hidden Continent
 
-Jabari dropped [[The Sons of Thunder]] on the shore of the uncharted continent and sailed back to [[Whitehall]] to await their return (the party still owed Ghara J'boi a prison break in Cape Durk). The party ventured inland, following the pull of [[Queensbane]] toward the gate to [[Limbo]].
+Jabari dropped [[The Sons of Thunder]] on the shore of the uncharted continent and sailed back to [[Whitehall]] to await their return (the party still owed Ghara J'boi a prison break in [[Cape Durk]]). The party ventured inland, following the pull of [[Queensbane]] toward the gate to [[Limbo]].
 
 ## The Reborn
 

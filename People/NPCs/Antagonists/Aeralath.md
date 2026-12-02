@@ -21,6 +21,9 @@ In the loom of fate kept by [[The Watcher]], the threads of all five are pulled 
 
 [[Queensbane]] is the only weapon that has ever harmed her. See [[Campaign 1 Loose Ends]] for why she wanted it reassembled.
 
+## Lieutenants
+The demon [[Rask]] was one of her lieutenants, operating in [[Dolghast]] in the guise of a [[The Black Crown|Black Crown]] cultist until [[The Sons of Thunder]] killed him. See [[The Raid on Tolvyrka Prison]].
+
 ## What is known of her power
 [[Dryzmir Aletall]], one of the five original heroes, remembers her only in fragments and is visibly frightened by them. She could be in more than one place at once. She could be whatever she wished. No preparation would be sufficient. Only [[Queensbane]] limited her enough that she could be harmed at all.
 

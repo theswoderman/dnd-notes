@@ -732,6 +732,8 @@ Once in Blubberpike, Davynn had a bittersweet reunion with his parents before he
   
 
 
+## [[The Raid on Tolvyrka Prison]]
+
 The following morning, Davynn teleported the group to a few miles outside Cape Dirk, along the eastern coast of Dolghast. Davynn used the Seeming spell to disguise the party as soldiers with Jakel posing as a political prisoner. They were able to march through the gates unbothered, but they faced many questions and suspicious guards once they approached Tolvyrka Prison, where Yosco was being held. The guards said they would need to be escorted inside to meet with Captain Nastia Venrael for further questions.
 
 The Sons Of Thunder made it half way through the prison before entering a warded anti-magic room that immediately dispelled their disguise. The martial members of the group easily dealt with the guards before Captain Venrael appeared with specialized riot troops, along with a mysterious cultist of the Black Crown who called himself Tyranus. The party dealt with the captain and Tiberius, a very powerful cleric of the pain domain, before Tyranus transformed and revealed himself as Rask, a mighty demon and lieutenant of Aeralath. Rask was an extremely dangerous foe who managed to cut off Bathoz’s hand and nearly cut out Davynn’s tongue. They managed to slay Rask and free Yosco and the rest of his crewmates, which included an emerald dragonborn sorcerer named Zakarr, a human fighter named Charles, and a human ranger named Amara. Just then, further reinforcements arrived. This time, it was the Knights of the Phoenix, an elite band of 5 warriors who were in a way Dolghast’s own version of the Sons of Thunder. Badly wounded and not ready for another fight, the party fled via teleportation back to Whitehall.

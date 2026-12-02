@@ -11,5 +11,7 @@ The reunion was bittersweet. [[Davynn Brindleknot|Davynn]] asked his parents whe
 
 After a brief reunion the four returned to [[Whitehall]] for one final good night's rest before the journey ahead.
 
+→ [[The Raid on Tolvyrka Prison]]
+
 ## Sources
 - [[Campaign 1 Summary]]
