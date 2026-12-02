@@ -28,7 +28,7 @@
 ## Notes
 
 we "defeated" diggory, he said he was impressed by us but was clearly capable of fighting much longer. he is extremely powerful compared to us and despite being outnumbered was able to hold his own 
-"i knew that if torm had chosen you he would have made sure you were well armed. i saw thol attempting to disarm you and knew it would be important for him to succeed. as you yourself just said it was the right thing for him to do"
 
 gribnik and zarisk have a conversation about what it means for him to have the heart of a dragon, but zarisk says it's not really possible to explain what it means. zarisk reveals that he has been living in the iron oak woods for centuries studying what made heroes special, but could not identify anything until he discovered gribnik, being intrigued by him breaking free from the life of his goblin clan. he saw a true hero in gribnik, inborn in him innately, which is why he chose to continue to watch him and guide his journey.
 
+i told diggory when i used the hourglass, allowing thol to disarm him in the bout. diggory expressed that this success likely meant a lot to thol, and thalrik chose to keep the moment a secret from thol.
