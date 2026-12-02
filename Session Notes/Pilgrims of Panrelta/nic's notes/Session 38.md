@@ -49,3 +49,4 @@ we see the form of torm, berrenar, and ilmater watching over our ritual from the
 zarisk gives us an option of a few different buffs, scales off of his chest
 diggory teleports us back to the refugee camp, we arrive in the middle of the pond, getting wet but not hurt
 
+aisha tells us that the mossclaw clan seems to have rapidly retreated recently, we're not sure why
