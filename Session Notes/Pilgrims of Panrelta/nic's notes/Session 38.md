@@ -36,4 +36,4 @@ Beemo**
 Gegga**
 
 
-guardian has 50 damage left
+guardian has 40 damage left
