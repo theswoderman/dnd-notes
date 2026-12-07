@@ -1,0 +1,30 @@
+# Session 39
+
+## Where we left off
+
+- Back at [[The Bettermans Guild]]'s refugee camp, soaking wet: [[Diggory Psalm|Diggory]] teleported the party into the pond
+- [[Aisha]] reports the [[Mossclaw]] have rapidly retreated
+- [[Torin Turen|Torin]] says the shadow on him has left and the balance has tipped back
+- New: [[Ring of Divine Inspiration]]; [[Zarisk]]'s scale buffs; [[Diggory Psalm|Diggory]]'s pearl (crush it to call him)
+- [[The Order of the Golden Gauntlet]] has gone to finish off [[Oraecheon Blackspire|Blackspire]]
+- To do: [[Falstad Firebeard|Falstad]] picks a new god; [[Gegga]]'s mask to [[Davynn Brindleknot]] at the end of [[The Pilgrimage]]; meet [[The Sons of Thunder]] near the old [[Blackwaste]]
+
+## Open threads
+
+- Why did the [[Mossclaw]] retreat so suddenly?
+- What lifted the shadow from [[Torin Turen|Torin]], and can the soul [[The Black Grail]] took be restored?
+- How does [[Torin Turen|Torin]] know the name "little shadow"?
+- What does [[Gribnik Mossfoot|Gribnik]] having the heart of a dragon mean?
+- Did [[The Order of the Golden Gauntlet]] kill [[Oraecheon Blackspire|Blackspire]] for good?
+- What is the greatwyrm in [[Gegga]]'s vision, and what curse was on her mask?
+- Why do the [[Sisters of the Gnarled Veil]] want [[Beemo]] dead, and what are they doing in the [[Dragonspine Mountains]]?
+- Why does [[Mirna Gribwood]] appear to everyone except [[Beemo]], and is she lodged in someone's mind?
+- Did losing the arm end [[Falstad Firebeard|Falstad]]'s curse, and is [[Thalrik Lastfeast|Thalrik]]'s lost connection the same curse?
+- What is the true nature of the [[Right of Return]]?
+- What does [[The Abyssal Orb]] want freeing from?
+- What is [[Tiamat]] moving toward?
+- What does [[Thalrik Lastfeast|Thalrik]]'s soul-pact with [[Torm]] mean in practice?
+- Where is [[Yorrisk]]?
+
+## Notes
+
