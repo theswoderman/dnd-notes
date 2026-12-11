@@ -28,4 +28,4 @@
 
 ## Notes
 
-we need to get an echorous mucusy substance from teh shell of sea flail snals which we can find in the bottom of the iron bay
+we need to get an echorous mucusy substance from teh shell of sea flail snals which we can find in the bottom of the iron bay in order to enhance the shield that thalrik purchased before leaving temple trueheart
