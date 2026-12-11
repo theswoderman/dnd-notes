@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/Campaign 1/Campaign 1 Summary.md",
+                "file": "Session Notes/Pilgrims of Panrelta/nic's notes/Session 39.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -29,7 +29,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Campaign 1 Summary"
+              "title": "Session 39"
             },
             "group": "5f6a3ec99364036b"
           }
@@ -84,7 +84,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Session Notes/Campaign 1/Campaign 1 Summary.md",
+                    "file": "Session Notes/Pilgrims of Panrelta/nic's notes/Session 39.md",
                     "options": {
                       "collapse-filter": false,
                       "search": "-file: \"00 - Panrelta Index\" -path:\"Session Notes\"  -tag:#ignore  ",
@@ -190,7 +190,7 @@
                     }
                   },
                   "icon": "lucide-git-fork",
-                  "title": "Graph of Campaign 1 Summary"
+                  "title": "Graph of Session 39"
                 },
                 "group": "5f6a3ec99364036b"
               }
@@ -415,10 +415,11 @@
   "active": "422715ec20929148",
   "lastOpenFiles": [
     "Session Notes/Pilgrims of Panrelta/nic's notes/Session 38.md",
+    "Session Notes/Pilgrims of Panrelta/nic's notes/Session 39.md",
+    "Session Notes/Campaign 1/Campaign 1 Summary.md",
     "Events/Pilgrims of Panrelta/Events/Return from Temple Trueheart.md",
     "Events/Pilgrims of Panrelta/Events/The Purification Ritual at Temple Trueheart.md",
     "People/The Good Ones/Falstad Firebeard.md",
-    "Session Notes/Campaign 1/Campaign 1 Summary.md",
     "Suggestions/Suggestion History/2026-12-01.md",
     "Locations/Material Plane/Cape Durk.md",
     "Groups/Knights of the Phoenix.md",
@@ -439,7 +440,6 @@
     "Items and Artifacts/Tyrant's Totem Necklace.md",
     "People/NPCs/Antagonists/The Fists of Bane.md",
     "Session Notes/Pilgrims of Panrelta/nic's notes/Session 36.md",
-    "Session Notes/Pilgrims of Panrelta/nic's notes/misc/Untitled.md",
     "Events/Elves and Orcs one shot",
     "index.md.tmp.5280.06df988a1a63",
     "index.md.tmp.5280.fba50aeb78ca",
