@@ -28,3 +28,4 @@
 
 ## Notes
 
+we need to get an echorous mucusy substance from teh shell of sea flail snals which we can find in the bottom of the iron bay
