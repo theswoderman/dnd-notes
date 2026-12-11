@@ -34,3 +34,14 @@ she says that she wants the "souls" inside beemo as recompence for us killing hi
 she says that beemo is a "piece of a puzzle they (the hags) have been trying to solve for over a century". he is stuffed full of souls that they want to use as energy for some magical ritual
 we fought with her and her winter wolves. we defeated one wolf this session, the other wolf and sila are still alive
 we learn from thalrik's divine sense that sila is a fiend
+
+turn order, beemo is next
+**Beemo  
+Thol  
+Sila  
+Saint DIck  
+Gribnik  
+Falstad  
+Glacier Wolf  
+Thalrik**  
+**Gegga**
