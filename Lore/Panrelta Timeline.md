@@ -58,7 +58,8 @@ Where the Sons of Thunder are now: [[Bathoz Manefell|Bathoz]] is with his tribe,
 19. [[Arrival at Temple Trueheart]]
 20. [[The Sparring Match at Temple Trueheart]]
 21. [[The Purification Ritual at Temple Trueheart]]
-22. [[Return from Temple Trueheart]], most recent
+22. [[Return from Temple Trueheart]]
+23. [[Sila Frostblood on the Road]], most recent
 
 Running alongside most of the above: [[The Dusk Hag's Dreams]].
 

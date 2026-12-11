@@ -16,4 +16,10 @@ The shade was described as an "unsuccessful" creation of the coven, where [[Beem
 
 Either way, the coven still wants [[Beemo]] dead.
 
+## Beemo's brother
+[[Sila Frostblood]] called the shade [[Beemo]]'s brother, and demanded the souls inside [[Beemo]] as recompense for its death. See [[Sila Frostblood on the Road]].
+
 See [[Panrelta Loose Ends]] for open questions.
+
+## Sources
+- [[Session 39]]

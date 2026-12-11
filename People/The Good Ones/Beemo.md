@@ -17,6 +17,9 @@ He is not the only thing they have made. A shade sent to kill him was another of
 
 He travels with a companion called Snot.
 
+## A piece of the puzzle
+According to [[Sila Frostblood]], Beemo is stuffed full of souls, and he is "a piece of a puzzle" the hags have been trying to solve for over a century. The coven wants those souls as energy for a magical ritual. She also called the shade the party killed his brother, and demanded his souls as recompense for it. See [[Sila Frostblood on the Road]].
+
 ## Key moments
 - Hasted [[Gribnik Mossfoot]] at [[The Battle at the Bridge]], then held an action to teleport the Fist of Oppression down among the party, who killed him in a single volley. See [[The Fists of Bane]]
 - Disguised himself as a packmate so [[The Collector]]'s corpse would answer freely, then dropped the disguise as the spell ended. See [[Speak with Dead with the Collector]]
@@ -55,3 +58,4 @@ See [[Panrelta Loose Ends]] for open questions.
 - [[Session 31]]
 - [[Session 32]]
 - [[Session 34]]
+- [[Session 39]]

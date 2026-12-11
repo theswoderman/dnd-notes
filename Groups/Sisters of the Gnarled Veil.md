@@ -14,6 +14,9 @@ The coven makes things. [[Beemo]] is one of them, and so was the shade they sent
 
 They want [[Beemo]] dead regardless.
 
+## The century-old puzzle
+According to [[Sila Frostblood]], [[Beemo]] is "a piece of a puzzle" the hags have been trying to solve for over a century. He is stuffed full of souls, and the coven wants them as energy for some magical ritual. She called the shade his brother, and demanded his souls as recompense for its death. See [[Sila Frostblood on the Road]].
+
 ## The plan
 Whatever they are planning is happening in the [[Dragonspine Mountains]]. It was hidden well enough that both [[Diggory Psalm]] and [[Torm]] failed to see it until [[Jäkel Aleister le Rouge|Jäkel]] raised the alarm. See [[Thalrik's Dream of Torm]].
 
@@ -42,3 +45,4 @@ See [[Panrelta Loose Ends]] for open questions.
 - [[Session 27]]
 - [[Session 28]]
 - [[Session 29]]
+- [[Session 39]]

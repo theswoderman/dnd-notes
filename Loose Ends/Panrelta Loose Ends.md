@@ -18,6 +18,7 @@ Unresolved threads from the [[00 - Panrelta Index|Pilgrims of Panrelta]] campaig
 - What the greatwyrm in [[Gegga]]'s flashback to her [[The Garden of Dreams|Garden of Dreams]] dream is, and what curse was on her mask. [[Diggory Psalm]] recommended bringing the mask to [[Davynn Brindleknot]] at the end of [[The Pilgrimage]]
 - What [[Zarisk]] means by [[Gribnik Mossfoot]] having, in some way, the heart of a dragon. [[Zarisk]] says it is not really possible to explain
 - What [[Tiamat]] is moving toward, and whether [[The Good Ones]] will be among the fifty heroes [[Zarisk]] is gathering to hold her back
+- [[Thalrik Lastfeast|Thalrik]]'s shield, bought at [[Temple Trueheart]], can be enhanced with mucus from the shells of sea flail snails at the bottom of the Iron Bay. Not yet gathered
 - [[Ky'ar Lastet]] has the camp and wants the guild. [[Torin Turen|Torin]] endorsed him, but the ambition predates the endorsement. Whether he can hold it against the [[Mossclaw]] without [[Torin Turen|Torin]] is unclear
 - The [[Mossclaw]] raids on [[The Bettermans Guild]]'s camp, and the one with the black mohawk who is expected back with reinforcements. The [[Mossclaw]] are [[Gribnik Mossfoot]]'s former tribe, and the raider [[Ky'ar Lastet]] saw matches a goblin the party once spared. Whether they know [[Gribnik Mossfoot|Gribnik]] is with [[The Good Ones]] is unknown. Whether the raids are connected to the [[House Dufrey]]--[[House Keroskav]] dispute over [[Yorrisk]] is also unclear
 - The [[Mossclaw]] seem to have retreated rapidly before the party's return from [[Temple Trueheart]]. Why is unknown
@@ -32,7 +33,11 @@ Unresolved threads from the [[00 - Panrelta Index|Pilgrims of Panrelta]] campaig
 - After weeks of the coven's dreams, the party had good dreams for once, and [[Beemo]] woke feeling lighter. Whether the coven's hold has slipped, or something else changed, is unclear
 - The [[Sisters of the Gnarled Veil]] are trying to kill [[Beemo]], and may also be working to resurrect a dragon. Both he and the shade they sent after him are their creations, one "successful" and one not, and it is unclear which is which. Why the coven wants him dead, and what they were trying to create, are unknown. See [[The Shade Sent for Beemo]]
 - Whatever the [[Sisters of the Gnarled Veil]] are planning is happening in the [[Dragonspine Mountains]], the same range where [[Diggory Psalm]] built his temple to [[Torm]]. It went unseen by both [[Diggory Psalm|Diggory]] and [[Torm]] until [[Jäkel Aleister le Rouge|Jäkel]] warned them
-- [[Sila Frostblood]], a bheur hag, is the coven's third member and entered the party's dreams for the first time on the fourth night, showing them a riverbank they reached the next morning. Why now, whether it was warning or bait, what her dire wolves are, and whether she shares the coven's interest in killing [[Beemo]]
+- [[Sila Frostblood]], a bheur hag, is the coven's third member and entered the party's dreams for the first time on the fourth night, showing them a riverbank they reached the next morning. Why she sent that dream, and whether it was warning or bait, are unknown
+- [[Sila Frostblood|Sila]] and one winter wolf are still standing in an unfinished fight on the road. See [[Sila Frostblood on the Road]]
+- [[Sila Frostblood|Sila]] registers as a fiend to [[Thalrik Lastfeast|Thalrik]]'s divine sense, though she is recorded as a bheur hag. Why is unclear
+- What century-old puzzle [[Beemo]] is a piece of, and what ritual the coven needs his souls to power. How the coven wanting his souls squares with wanting him dead is also unclear
+- [[Sila Frostblood|Sila]] called the shade [[Beemo]]'s brother. Whether that is literal
 - [[Oraecheon Blackspire]]'s name came from [[Gribnik Mossfoot]]'s dream of [[The Laughing Princes Constellation|the Laughing Princes constellation]]. Why the coven delivered it is unknown
 - Whether [[Torin Turen]]'s worsening dreams are the same coven's work. The party thinks a hag lured him into the [[Sage Thorn Forest|Sagethorn]], but his dream is different in kind: a black grail and a stone tomb, no hag
 

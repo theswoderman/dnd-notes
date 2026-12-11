@@ -70,6 +70,11 @@ In the match he used the hourglass to give [[Thol]] a second attempt at taking t
 
 [[Diggory Psalm|Diggory]] gave him a small pearl: crushing it lets [[Diggory Psalm|Diggory]] know that [[The Good Ones]] wish to speak with him. He took part in the circle magic ritual that purged the party's cursed items, during which the forms of [[Torm]], [[Berrenar]] and [[Illmater]] watched from the constellations. See [[The Purification Ritual at Temple Trueheart]].
 
+He bought a shield before leaving the temple. It can be enhanced with a mucus-like substance (recorded as "echorous") from the shells of sea flail snails, found at the bottom of the Iron Bay.
+
+## On the road
+His divine sense registered [[Sila Frostblood]] as a fiend when she confronted the party on the road. See [[Sila Frostblood on the Road]].
+
 ## Sources
 - [[Prelude for Thalrik Lastfeast]]
 - [[Session 27]]
@@ -83,3 +88,4 @@ In the match he used the hourglass to give [[Thol]] a second attempt at taking t
 - [[Session 36]]
 - [[Session 37]]
 - [[Session 38]]
+- [[Session 39]]

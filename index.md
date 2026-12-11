@@ -90,7 +90,8 @@ The earliest sessions were never written down, so what follows is the order thin
 19. [[Arrival at Temple Trueheart]]
 20. [[The Sparring Match at Temple Trueheart]]
 21. [[The Purification Ritual at Temple Trueheart]]
-22. [[Return from Temple Trueheart]], most recent
+22. [[Return from Temple Trueheart]]
+23. [[Sila Frostblood on the Road]], most recent
 
 Full detail is on [[Panrelta Timeline]].
 
@@ -111,6 +112,8 @@ At the temple [[Falstad Firebeard|Falstad]]'s cursed arm was cut off, and his go
 In a sparring match against [[Diggory Psalm|Diggory]], [[Aeroth]] and [[Gilead Dragonsong|Gilead]], the party took [[Diggory Psalm|Diggory]]'s sword, the [[Hand of Truth]], though he was clearly holding back. See [[The Sparring Match at Temple Trueheart]]. That evening the order taught them circle magic, and [[Diggory Psalm|Diggory]] led them in a ritual on the temple roof that purged the party's cursed items and destroyed [[Antagony]], watched by the forms of [[Torm]], [[Berrenar]] and [[Illmater]] in the stars. See [[The Purification Ritual at Temple Trueheart]].
 
 Back at the camp, the [[Mossclaw]] raiders seem to have pulled back, and [[Torin Turen|Torin]] says the shadow weighing on him has lifted. See [[Return from Temple Trueheart]].
+
+On the road out of the camp, [[Sila Frostblood]] of the [[Sisters of the Gnarled Veil]] broke into a bandit ambush with her winter wolves, demanding the souls inside [[Beemo]]. She says he is "a piece of a puzzle" the hags have been working on for over a century, and the coven wants his souls to power a ritual. The fight is unfinished. See [[Sila Frostblood on the Road]].
 
 The party still carries [[The Abyssal Orb]], meant for [[The Sons of Thunder]], which has said "free me" to [[Thalrik Lastfeast|Thalrik]] alone.
 
