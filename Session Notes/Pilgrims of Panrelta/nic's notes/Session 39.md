@@ -29,3 +29,5 @@
 ## Notes
 
 we need to get an echorous mucusy substance from teh shell of sea flail snals which we can find in the bottom of the iron bay in order to enhance the shield that thalrik purchased before leaving temple trueheart
+beemo asked [[Ky'ar Lastet|Kyar]] if he knew anything about blackspire because Kyar is also a drow
+	
