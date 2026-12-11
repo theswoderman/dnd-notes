@@ -29,5 +29,6 @@
 ## Notes
 
 we need to get an echorous mucusy substance from the shell of sea flail snals which we can find in the bottom of the iron bay in order to enhance the shield that thalrik purchased before leaving temple trueheart
-we encounter sila frostblood and she says that she wants the "souls" inside beemo as recompence for us killing his brother previously (the shade)
+the party set out on the raod, the weather got worse and worse progressively, we were ambushed by bandits before our fight was iterrutped by sila frostblood
+she says that she wants the "souls" inside beemo as recompence for us killing his brother previously (the shade)
 she says that beemo is a "piece of a puzzle they (the hags) have been trying to solve for over a century". he is stuffed full of souls that they want to use as energy for some magical ritual
