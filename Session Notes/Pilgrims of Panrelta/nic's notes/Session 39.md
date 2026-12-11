@@ -32,3 +32,4 @@ we need to get an echorous mucusy substance from the shell of sea flail snals wh
 the party set out on the raod, the weather got worse and worse progressively, we were ambushed by bandits before our fight was iterrutped by sila frostblood
 she says that she wants the "souls" inside beemo as recompence for us killing his brother previously (the shade)
 she says that beemo is a "piece of a puzzle they (the hags) have been trying to solve for over a century". he is stuffed full of souls that they want to use as energy for some magical ritual
+we fought with her and her winter wolves. we defeated one wolf this session, the other wolf and sila are still alive
